@@ -1,0 +1,1036 @@
+
+/* ==========================================
+   ABOUT US
+   MATCH BIOENERGY AND BIOFERTILIZERS UI
+========================================== */
+
+.about-clean {
+    --ab-forest: #174530;
+    --ab-green: #47884a;
+    --ab-text: #607565;
+    --ab-border: #e0e9dc;
+    --ab-card: #fcfdfa;
+    --ab-icon: #edf6e9;
+    --ab-soft: #f7fbf4;
+
+    width: 100%;
+    min-width: 0;
+    background: white;
+    overflow-x: clip;
+}
+
+.about-clean,
+.about-clean * {
+    box-sizing: border-box;
+}
+
+
+
+.about-clean .ac-container > *,
+.about-clean .grid > * {
+    min-width: 0;
+}
+
+.about-clean .ac-section {
+    padding-block: clamp(32px, 3.6vw, 56px);
+    scroll-margin-top: 24px;
+}
+
+
+
+
+
+
+
+
+
+.about-clean .ac-soft {
+    background: var(--ab-soft);
+}
+
+/* ==========================================
+   PAGE INTRO
+   SAME STYLE AS BIOENERGY PAGE
+========================================== */
+
+.about-clean .ac-intro {
+    position: relative;
+    isolation: isolate;
+    overflow: hidden;
+
+    padding-block: clamp(36px, 4.5vw, 64px);
+
+    background:
+        radial-gradient(
+            ellipse at 90% 15%,
+            #e4f2dd,
+            transparent 46%
+        ),
+        #f7fbf4;
+
+    border-bottom: 1px solid #e1ebdd;
+}
+
+.about-clean .ac-eyebrow {
+    display: inline-flex;
+    align-items: center;
+
+    margin-bottom: 18px;
+    padding: 8px 16px;
+
+    border: 1px solid #d9e8d4;
+    border-radius: 999px;
+
+    background: rgba(255,255,255,.75);
+
+    color: #4a8050;
+font-weight: 700;
+text-transform: uppercase;
+
+    backdrop-filter: blur(12px);
+}
+
+
+
+.about-clean .ac-accent-line {
+    width: 60px;
+    height: 3px;
+    margin-top: 18px;
+    border-radius: 4px;
+    background: #4e9551;
+}
+
+/* ==========================================
+   SECTION NAVIGATION
+========================================== */
+
+.about-clean .ac-navigation {
+    background: white;
+    border-bottom: 1px solid var(--ab-border);
+}
+
+.about-clean .ac-navigation-inner {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding-block: 14px;
+}
+
+.about-clean .ac-navigation a {
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+
+    padding: 9px 15px;
+
+    border: 1px solid #d8e8d3;
+    border-radius: 999px;
+
+    background: white;
+
+    color: #46814c;
+
+font-weight: 600;
+    text-decoration: none;
+
+    transition:
+        background-color .25s ease,
+        color .25s ease,
+        border-color .25s ease;
+}
+
+.about-clean .ac-navigation a:hover {
+    color: white;
+    background: #174f37;
+    border-color: #174f37;
+}
+
+.about-clean .ac-section-heading {
+    margin-bottom: 24px;
+}
+
+.about-clean .ac-section-number {
+    display: inline-block;
+    margin-bottom: 10px;
+
+    color: #47884a;
+font-weight: 700;
+}
+
+/* ==========================================
+   SHARED WEBSITE CARD DESIGN
+========================================== */
+
+.about-clean :is(
+    .ac-editorial-copy,
+    .ac-vision-card,
+    .ac-mission-card,
+    .ac-problem-row,
+    .ac-f-item,
+    .ac-scope-content,
+    .ac-objective-card,
+    .ac-accordion,
+    .ac-agreements,
+    .ac-capabilities
+) { position: relative; min-width: 0; }
+
+/* Green underline animation */
+
+.about-clean :is(
+    .ac-editorial-copy,
+    .ac-vision-card,
+    .ac-mission-card,
+    .ac-problem-row,
+    .ac-f-item,
+    .ac-scope-content,
+    .ac-objective-card,
+    .ac-accordion,
+    .ac-agreements,
+    .ac-capabilities,
+    .about-clean-leadership article
+)::after {
+    content: "";
+
+    position: absolute;
+    bottom: 0;
+    left: 6%;
+
+    width: 88%;
+    height: 3px;
+
+    border-radius: 4px;
+    background: #4e9551;
+
+    transform: scaleX(0);
+    transform-origin: left;
+
+    pointer-events: none;
+    transition: transform .4s ease;
+}
+
+/* ==========================================
+   COMPANY PROFILE
+========================================== */
+
+.about-clean .ac-editorial {
+    display: grid;
+    grid-template-columns: minmax(0,1fr);
+    gap: 18px;
+}
+
+.about-clean .ac-editorial .ac-section-heading {
+    margin-bottom: 0;
+}
+
+.about-clean .ac-editorial-copy {
+    padding: clamp(20px, 3vw, 38px);
+}
+
+.about-clean .ac-editorial-copy p + p {
+    margin-top: 18px;
+}
+
+/* ==========================================
+   VISION AND MISSION
+========================================== */
+
+.about-clean .ac-vision-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap: 20px;
+    align-items: stretch;
+}
+
+.about-clean .ac-vision-grid > * {
+    min-width: 0;
+}
+
+.about-clean .ac-vision-card,
+.about-clean .ac-mission-card {
+    height: 100%;
+    padding: clamp(22px, 3vw, 34px);
+}
+
+/* Matching icon tiles from service pages */
+
+.about-clean .ac-icon {
+    display: grid;
+    place-items: center;
+
+    width: 52px;
+    height: 52px;
+
+    margin-bottom: 20px;
+
+    background: #edf6e9;
+    border: 1px solid #deead9;
+    border-radius: 14px;
+
+    color: #47884a;
+
+    transition: transform .3s ease;
+}
+
+.about-clean .ac-vision-card p,
+.about-clean .ac-mission-card p {
+    margin-top: 16px;
+}
+
+/* Mission uses a soft green variation */
+
+.about-clean .ac-mission-card {
+    background: #f0f7ec;
+}
+
+/* ==========================================
+   PROBLEM ADDRESSED
+========================================== */
+
+.about-clean .ac-problem-list {
+    display: grid;
+    gap: 14px;
+}
+
+.about-clean .ac-problem-row {
+    display: grid;
+
+    grid-template-columns:
+        48px minmax(0,1fr);
+
+    gap: 18px;
+    align-items: start;
+
+    padding: clamp(18px, 2.5vw, 30px);
+}
+
+.about-clean .ac-row-number {
+    display: grid;
+    place-items: center;
+
+    width: 44px;
+    height: 44px;
+
+    border-radius: 12px;
+    background: #edf6e9;
+
+    color: #47884a;
+font-weight: 700;
+}
+
+/* ==========================================
+   3F SOLUTION
+   SAME LIGHT GREEN AS BIOENERGY CTA
+========================================== */
+
+.about-clean .ac-dark {
+    background: #eef7e9;
+    border-block: 1px solid #e0eada;
+}
+
+.about-clean .ac-three-f {
+    display: grid;
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap: 16px;
+    margin-block: 24px;
+}
+
+.about-clean .ac-f-item {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    gap: 12px;
+
+    padding: clamp(18px, 2.5vw, 28px);
+
+    background: white;
+}
+
+.about-clean .ac-f-item svg {
+    flex-shrink: 0;
+
+    width: 46px;
+    height: 46px;
+    padding: 10px;
+
+    background: #edf6e9;
+    border-radius: 12px;
+    color: #47884a;
+}
+
+/* ==========================================
+   PROJECT SCOPE
+========================================== */
+
+.about-clean .ac-scope-content {
+    display: grid;
+    gap: 18px;
+
+    padding: clamp(22px,3vw,36px);
+
+    border-left: 4px solid #79a86b;
+}
+
+.about-clean .ac-scope-content > * + * {
+    padding-top: 16px;
+    border-top: 1px solid #e3ebe0;
+}
+
+/* ==========================================
+   OBJECTIVES
+   RESPONSIVE SERVICE CARD GRID
+========================================== */
+
+.about-clean .ac-objective-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3,minmax(0,1fr));
+
+    gap: 16px;
+    align-items: stretch;
+}
+
+.about-clean .ac-objective-grid > * {
+    min-width: 0;
+}
+
+.about-clean .ac-objective-card {
+    height: 100%;
+    padding: clamp(20px,2.5vw,30px);
+}
+
+.about-clean .ac-objective-number {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 44px;
+    height: 44px;
+
+    margin-bottom: 16px;
+
+    background: #edf6e9;
+    border: 1px solid #deead9;
+    border-radius: 12px;
+
+    color: #47884a;
+
+font-weight: 700;
+}
+
+.about-clean .ac-objective-grid > :last-child {
+    grid-column: 1 / -1;
+}
+
+/* ==========================================
+   TECHNOLOGY ACCORDIONS
+========================================== */
+
+.about-clean .ac-accordion-list {
+    display: grid;
+    gap: 12px;
+}
+
+.about-clean .ac-accordion {
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+.about-clean .ac-accordion summary {
+    display: grid;
+
+    grid-template-columns:
+        44px minmax(0,1fr) 20px;
+
+    align-items: center;
+    gap: 14px;
+
+    padding: 20px;
+
+    color: #174530;
+
+font-weight: 600;
+
+    list-style: none;
+    cursor: pointer;
+}
+
+.about-clean
+.ac-accordion summary::-webkit-details-marker {
+    display: none;
+}
+
+.about-clean .ac-accordion[open] {
+    border-color: #bed9b7;
+    background: white;
+}
+
+.about-clean .ac-accordion-body {
+    padding: 20px 26px 26px;
+    border-top: 1px solid #e0e9dc;
+
+    animation: abExpand .3s ease both;
+}
+
+.about-clean .ac-expand-icon {
+    position: relative;
+    width: 20px;
+    height: 20px;
+}
+
+.about-clean .ac-expand-icon::before,
+.about-clean .ac-expand-icon::after {
+    content: "";
+
+    position: absolute;
+    top: 9px;
+    left: 3px;
+
+    width: 14px;
+    height: 2px;
+
+    background: #47884a;
+
+    transition: transform .25s ease;
+}
+
+.about-clean .ac-expand-icon::after {
+    transform: rotate(90deg);
+}
+
+.about-clean
+.ac-accordion[open]
+.ac-expand-icon::after {
+    transform: rotate(0);
+}
+
+/* ==========================================
+   TECHNOLOGY AGREEMENTS
+========================================== */
+
+.about-clean .ac-agreements {
+    margin-top: 22px;
+    padding: clamp(20px,3vw,34px);
+}
+
+.about-clean .ac-checklist {
+    display: grid;
+    grid-template-columns:
+        repeat(2,minmax(0,1fr));
+
+    gap: 0 24px;
+
+    margin-top: 18px;
+    padding: 0;
+    list-style: none;
+}
+
+.about-clean .ac-checklist li {
+    display: grid;
+    grid-template-columns:
+        26px minmax(0,1fr);
+
+    gap: 10px;
+    align-items: start;
+
+    padding-block: 16px;
+
+    border-bottom: 1px solid #e3ebe0;
+}
+
+.about-clean .ac-checklist li > span {
+    display: grid;
+    place-items: center;
+
+    width: 23px;
+    height: 23px;
+
+    background: #edf6e9;
+    border-radius: 50%;
+
+    color: #47884a;
+}
+
+/* ==========================================
+   COMPANY CAPABILITIES
+========================================== */
+
+.about-clean .ac-capabilities {
+    margin-top: 22px;
+    padding: clamp(20px,3vw,34px);
+
+    background: #eef7e9;
+}
+
+.about-clean .ac-capability-intro {
+    color: #174530;
+}
+
+.about-clean .ac-capabilities ol {
+    padding: 0;
+    margin-top: 18px;
+    list-style: none;
+}
+
+.about-clean .ac-capabilities li {
+    display: grid;
+    grid-template-columns:
+        32px minmax(0,1fr);
+
+    align-items: start;
+    gap: 12px;
+
+    padding-block: 15px;
+
+    border-top: 1px solid #d9e7d3;
+}
+
+.about-clean .ac-capabilities li > span {
+    color: #47884a;
+}
+
+/* ==========================================
+   LEADERSHIP
+========================================== */
+
+.about-clean .about-clean-leadership {
+    background: #f7fbf4;
+    padding-block: clamp(32px,4vw,56px);
+}
+
+.about-clean .about-clean-leadership article {
+    position: relative;
+    min-width: 0;
+    max-width: 100%;
+    overflow: hidden;
+}
+
+.about-clean .about-clean-leadership img {
+    max-width: 100%;
+
+    transition: scale .4s ease;
+}
+
+/* ==========================================
+   HOVER EFFECTS - MATCH OTHER PAGES
+========================================== */
+
+@media (hover: hover) and (pointer: fine) {
+
+    
+
+    .about-clean :is(
+        .premium-card,
+        .about-clean-leadership article
+    ):hover::after {
+        transform: scaleX(1);
+    }
+
+    .about-clean .premium-card:hover .ac-icon {
+        transform: rotate(-5deg) scale(1.08);
+    }
+
+    .about-clean
+    .about-clean-leadership article:hover img {
+        scale: 1.035;
+    }
+}
+
+/* ==========================================
+   SELECTED CARD EFFECT
+========================================== */
+
+.about-clean .ac-card-selected {
+    border-color: #639c60 !important;
+
+    background-color: #edf6e9;
+
+    box-shadow:
+        0 10px 26px rgba(17,65,38,.11);
+}
+
+.about-clean .ac-card-selected::after {
+    transform: scaleX(1);
+}
+
+.about-clean a:focus-visible,
+.about-clean summary:focus-visible {
+    outline: 2px solid #639c60;
+    outline-offset: 3px;
+}
+
+@keyframes abExpand {
+    from {
+        opacity: 0;
+        transform: translateY(-5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ==========================================
+   TABLET RESPONSIVENESS
+========================================== */
+
+@media (max-width: 1023px) {
+
+    .about-clean .ac-objective-grid {
+        grid-template-columns:
+            repeat(2,minmax(0,1fr));
+    }
+
+    
+}
+
+/* ==========================================
+   MOBILE RESPONSIVENESS
+========================================== */
+
+@media (max-width: 767px) {
+
+    
+
+    .about-clean .ac-section {
+        padding-block: 30px;
+    }
+
+    .about-clean .ac-vision-grid,
+    .about-clean .ac-objective-grid,
+    .about-clean .ac-checklist {
+        grid-template-columns:
+            minmax(0,1fr);
+    }
+
+    .about-clean .ac-three-f {
+        grid-template-columns:
+            minmax(0,1fr);
+
+        gap: 10px;
+    }
+
+    .about-clean .ac-f-item {
+        justify-content: flex-start;
+    }
+
+    .about-clean .ac-navigation-inner {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        scrollbar-width: thin;
+    }
+
+    .about-clean .ac-navigation a {
+        white-space: nowrap;
+    }
+
+    .about-clean .ac-problem-row {
+        grid-template-columns:
+            34px minmax(0,1fr);
+
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .about-clean .ac-row-number {
+        width: 34px;
+        height: 34px;
+}
+
+    .about-clean .ac-accordion summary {
+        grid-template-columns:
+            34px minmax(0,1fr) 20px;
+
+        gap: 10px;
+        padding: 15px;
+    }
+
+    .about-clean .ac-accordion-body {
+        padding: 16px;
+    }
+
+    .about-clean .premium-card {
+        border-radius: 18px;
+    }
+}
+
+@media (max-width: 359px) {
+
+    
+
+    
+}
+
+/* ACCESSIBILITY */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-clean *,
+    .about-clean *::before,
+    .about-clean *::after {
+        animation: none !important;
+        transition: none !important;
+    }
+
+    .about-clean .premium-card:hover {
+        transform: none;
+    }
+}
+
+
+/* ABOUT STICKY NAV CSS START */
+
+/* Allow sticky positioning */
+
+.about-clean {
+    overflow: visible;
+}
+
+/* Freeze navigation below the main header */
+
+.about-clean .ac-navigation {
+
+    position: sticky;
+
+    top: var(--ac-sticky-top, 0px);
+
+    z-index: 30;
+
+    width: 100%;
+
+    background: rgba(255, 255, 255, 0.97);
+
+    border-bottom: 1px solid #e0e9dc;
+
+    backdrop-filter: blur(16px);
+
+    transition: box-shadow 250ms ease;
+}
+
+/* Shadow appears only after sticking */
+
+.about-clean .ac-navigation.ac-is-sticky {
+
+    box-shadow:
+        0 6px 22px rgba(23, 76, 53, 0.08);
+}
+
+/* Active section highlight */
+
+.about-clean .ac-navigation a.ac-nav-active {
+
+    background: #174c35;
+
+    border-color: #174c35;
+
+    color: #ffffff;
+
+    box-shadow:
+        0 3px 10px rgba(23, 76, 53, 0.12);
+}
+
+/* Prevent headings hiding underneath navigation */
+
+.about-clean section[id],
+.about-clean #leadership {
+
+    scroll-margin-top:
+        var(--ac-anchor-offset, 160px);
+}
+
+/* Keep navigation responsive */
+
+.about-clean .ac-navigation-inner {
+
+    display: flex;
+
+    flex-wrap: nowrap;
+
+    align-items: center;
+
+    overflow-x: auto;
+
+    overscroll-behavior-x: contain;
+
+    scrollbar-width: none;
+}
+
+.about-clean
+.ac-navigation-inner::-webkit-scrollbar {
+
+    display: none;
+}
+
+.about-clean .ac-navigation a {
+
+    flex-shrink: 0;
+
+    white-space: nowrap;
+}
+
+/* Mobile navigation */
+
+@media (max-width: 767px) {
+
+    .about-clean .ac-navigation-inner {
+
+        padding-block: 10px;
+
+        gap: 8px;
+    }
+
+    .about-clean .ac-navigation a {
+
+        padding: 9px 13px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-clean .ac-navigation,
+    .about-clean .ac-navigation a {
+
+        transition: none;
+    }
+}
+
+/* ABOUT STICKY NAV CSS END */
+
+
+/* ABOUT SHARED DESIGN CORRECTIONS START */
+
+.about-clean {
+    font-family: var(--font-sans);
+}
+
+.about-clean .ac-container {
+    min-width: 0;
+}
+
+.about-clean p {
+    overflow-wrap: anywhere;
+}
+
+/* Bioenergy pill typography */
+
+.about-clean .ac-navigation a {
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+/* Existing eyebrow typography */
+
+.about-clean .ac-eyebrow {
+    font-size: 0.72rem;
+    letter-spacing: 0.17em;
+    font-weight: 700;
+}
+
+/* Shared feature-card icon treatment */
+
+.about-clean .ac-icon {
+    width: 64px;
+    height: 64px;
+    border: none;
+    border-radius: 16px;
+    background: #eaf4e6;
+    color: var(--color-leaf);
+}
+
+/* FeatureCard padding */
+
+.about-clean .ac-vision-card,
+.about-clean .ac-mission-card,
+.about-clean .ac-objective-card {
+    padding: 28px;
+}
+
+/* Section number typography */
+
+.about-clean .ac-section-number {
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.17em;
+    color: #438343;
+}
+
+.about-clean .ac-row-number,
+.about-clean .ac-objective-number {
+    font-family: var(--font-serif);
+    font-size: 20px;
+    font-weight: 500;
+}
+
+/* Consistent accordion typography */
+
+.about-clean .ac-accordion summary {
+    font-size: 14px;
+    font-weight: 600;
+}
+
+/* Preserve selection highlighting */
+
+.about-clean .ac-card-selected {
+    border-color: #639c60;
+    background-color: #edf6e9;
+}
+
+/* Avoid nested hover movement */
+
+.about-clean .ac-accordion-list,
+.about-clean .ac-accordion-body {
+    transform: none;
+}
+
+/* Match FeatureCard desktop spacing */
+
+@media (min-width: 1024px) {
+
+    .about-clean .ac-vision-card,
+    .about-clean .ac-mission-card,
+    .about-clean .ac-objective-card {
+        padding: 32px;
+    }
+}
+
+/* Keep compact mobile spacing */
+
+@media (max-width: 767px) {
+
+    .about-clean .ac-vision-card,
+    .about-clean .ac-mission-card,
+    .about-clean .ac-objective-card {
+        padding: 20px;
+    }
+
+    .about-clean .ac-navigation a {
+        font-size: 12px;
+    }
+
+    .about-clean .ac-row-number {
+        font-size: 16px;
+    }
+
+    .about-clean .ac-icon {
+        width: 48px;
+        height: 48px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+    .about-clean .premium-card:hover {
+        transform: none;
+    }
+}
+
+/* ABOUT SHARED DESIGN CORRECTIONS END */
