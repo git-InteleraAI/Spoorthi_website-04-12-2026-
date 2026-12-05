@@ -1,3 +1,4 @@
+import { officialContacts } from "../data/officialContacts";
 
 import {
   Mail,
@@ -25,18 +26,7 @@ import Reveal from "../components/Reveal";
 const contactInfo = {
   companyName: "Sphoorthi Bioenergy Private Limited",
 
-  email: "Sphoorthibb@yahoo.com",
-
-  phoneNumbers: [
-    {
-      display: "+91 6304867369",
-      href: "tel:+916304867369",
-    },
-    {
-      display: "+91 9371083969",
-      href: "tel:+919371083969",
-    },
-  ],
+  email: officialContacts.generalEmails[0],
 
   offices: [
     {
@@ -45,12 +35,12 @@ const contactInfo = {
       title: "Registered Office",
 
       address:
-        "376, Dhyana Spoorthi Awas, Bokara Road, Godhani Satrapur, Kamthi, Mahadula, Nagpur - 441111, Maharashtra, India.",
+        "# 376, DHYANA SPOORTHI AWAS, Nagpur-441123, Nagpur (Dist), Maharashtra, India",
 
       icon: MapPin,
 
       mapUrl:
-        "https://www.google.com/maps/search/?api=1&query=376%2C%20Dhyana%20Spoorthi%20Awas%2C%20Bokara%20Road%2C%20Godhani%20Satrapur%2C%20Kamthi%2C%20Mahadula%2C%20Nagpur%20-%20441111%2C%20Maharashtra%2C%20India.",
+        "https://www.google.com/maps/search/?api=1&query=%23%20376%2C%20DHYANA%20SPOORTHI%20AWAS%2C%20Nagpur-441123%2C%20Nagpur%20(Dist)%2C%20Maharashtra%2C%20India",
 
       mapLabel: "View Nagpur Office",
 
@@ -62,12 +52,12 @@ const contactInfo = {
       title: "Administration Office",
 
       address:
-        "Flat No. G3, Banjara Springs, Road No. 10, Banjara Hills, Hyderabad - 500034, Telangana, India.",
+        "G3, Banjara Springs, Road No. 10, Banjara Hills, Hyderabad – 500034",
 
       icon: Building2,
 
       mapUrl:
-        "https://www.google.com/maps/search/?api=1&query=Flat%20No.%20G3%2C%20Banjara%20Springs%2C%20Road%20No.%2010%2C%20Banjara%20Hills%2C%20Hyderabad%20-%20500034%2C%20Telangana%2C%20India.",
+        "https://www.google.com/maps/search/?api=1&query=G3%2C%20Banjara%20Springs%2C%20Road%20No.%2010%2C%20Banjara%20Hills%2C%20Hyderabad%20%E2%80%93%20500034",
 
       mapLabel: "View Hyderabad Office",
 
@@ -281,87 +271,114 @@ export default function Contact() {
 
                 {/* EMAIL CARD */}
 
-                <div className="group flex items-start gap-4 rounded-[20px] border border-[#e1ecdd] bg-white p-5 transition-all duration-300 hover:border-[#b9d7b7] hover:shadow-md">
+                <div className="group flex items-start gap-4 rounded-[20px] border border-[#e1ecdd] bg-white p-4 transition-all duration-300 hover:border-[#b9d7b7] hover:shadow-md sm:p-5">
 
                   <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#edf6e9] text-[#488b4c]">
-
-                    <Mail
-                      size={23}
-                      strokeWidth={1.7}
-                    />
-
+                    <Mail size={23} strokeWidth={1.7} />
                   </div>
 
                   <div className="min-w-0 flex-1">
 
                     <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#86a088]">
-                      Email Address
-                    </p>
-
-                    <a
-                      href={`mailto:${contactInfo.email}`}
-                      className="mt-2 block break-all text-[15px] font-semibold text-[#215c3a] transition-colors hover:text-[#4b9550] hover:underline"
-                    >
-                      {contactInfo.email}
-                    </a>
-
-                    <p className="mt-2 text-sm text-[#859086]">
-                      General enquiries & partnerships
-                    </p>
-
-                  </div>
-
-                  <ArrowUpRight
-                    size={18}
-                    className="shrink-0 text-[#82aa83] transition-transform duration-300 group-hover:-translate-y-1 group-hover:translate-x-1"
-                  />
-
-                </div>
-
-                {/* PHONE CARD */}
-
-                <div className="group mt-4 flex items-start gap-4 rounded-[20px] border border-[#e1ecdd] bg-white p-5 transition-all duration-300 hover:border-[#b9d7b7] hover:shadow-md">
-
-                  <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#edf6e9] text-[#488b4c]">
-
-                    <Phone
-                      size={23}
-                      strokeWidth={1.7}
-                    />
-
-                  </div>
-
-                  <div className="min-w-0 flex-1">
-
-                    <p className="text-xs font-semibold uppercase tracking-[0.12em] text-[#86a088]">
-                      Phone Numbers
+                      For Information
                     </p>
 
                     <div className="mt-2 flex flex-col gap-2">
-
-                      {contactInfo.phoneNumbers.map(
-                        (phone) => (
-                          <a
-                            key={phone.href}
-                            href={phone.href}
-                            className="w-fit text-[15px] font-semibold text-[#215c3a] transition-colors hover:text-[#4b9550] hover:underline"
-                          >
-                            {phone.display}
-                          </a>
-                        )
-                      )}
-
+                      {officialContacts.generalEmails.map((email) => (
+                        <a
+                          key={email}
+                          href={`mailto:${email}`}
+                          className="block break-all text-[14px] font-semibold text-[#215c3a] transition-colors hover:text-[#4b9550] hover:underline sm:text-[15px]"
+                        >
+                          {email}
+                        </a>
+                      ))}
                     </div>
 
-                    <p className="mt-3 text-sm text-[#859086]">
-                      Tap a number to call
-                    </p>
+                    <a
+                      href={officialContacts.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="mt-3 block break-all text-sm font-medium text-[#488b4c] hover:underline"
+                    >
+                      www.sphoorthibioenergy.com
+                    </a>
 
                   </div>
 
                 </div>
 
-                {/* 3F TAGS */}
+{/* PROJECT CONTACT PERSONS */}
+
+                <div className="mt-6">
+
+                  <h4 className="mb-4 font-serif text-xl font-semibold text-[#174530] sm:text-2xl">
+                    Contact Persons for Projects
+                  </h4>
+
+                  <div className="grid gap-4">
+
+                    {officialContacts.projectContacts.map((person) => (
+
+                      <article
+                        key={person.name}
+                        className="group min-w-0 rounded-[20px] border border-[#e1ecdd] bg-white p-4 transition-all duration-300 hover:-translate-y-0.5 hover:border-[#b9d7b7] hover:shadow-md sm:p-5"
+                      >
+
+                        <div className="flex items-center gap-3">
+
+                          <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-2xl bg-[#edf6e9] text-[#488b4c]">
+                            <Users size={22} strokeWidth={1.7} />
+                          </div>
+
+                          <h5 className="min-w-0 font-serif text-[19px] font-semibold leading-snug text-[#174530]">
+                            {person.name}
+                          </h5>
+
+                        </div>
+
+                        <div className="mt-4 flex items-center gap-3">
+
+                          <Phone size={17} className="shrink-0 text-[#488b4c]" />
+
+                          <a
+                            href={person.phoneHref}
+                            className="text-[15px] font-semibold text-[#215c3a] hover:text-[#4b9550] hover:underline"
+                          >
+                            {person.phone}
+                          </a>
+
+                        </div>
+
+                        <div className="mt-3 flex items-start gap-3">
+
+                          <Mail size={17} className="mt-1 shrink-0 text-[#488b4c]" />
+
+                          <div className="min-w-0 flex-1 space-y-2">
+
+                            {person.emails.map((email) => (
+                              <a
+                                key={email}
+                                href={`mailto:${email}`}
+                                className="block break-all text-[14px] font-medium leading-6 text-[#215c3a] hover:text-[#4b9550] hover:underline"
+                              >
+                                {email}
+                              </a>
+                            ))}
+
+                          </div>
+
+                        </div>
+
+                      </article>
+
+                    ))}
+
+                  </div>
+
+                </div>
+
+{/* 3F TAGS */}
 
                 <div className="mt-6 flex flex-wrap items-center gap-3 border-t border-[#e3ecdf] pt-5">
 

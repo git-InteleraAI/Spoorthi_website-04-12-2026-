@@ -1,3 +1,4 @@
+import { officialContacts } from "../data/officialContacts";
 
 import { Link } from "react-router-dom";
 
@@ -18,32 +19,21 @@ import {
 const company = {
   name: "Sphoorthi Bioenergy Private Limited",
 
-  logo: "/images/logo-transparent.png",
+  logo: "/images/spoorthi_Logo.png",
 
-  email: "Sphoorthibb@yahoo.com",
-
-  phones: [
-    {
-      display: "+91 6304867369",
-      link: "tel:+916304867369",
-    },
-    {
-      display: "+91 9371083969",
-      link: "tel:+919371083969",
-    },
-  ],
+  email: officialContacts.generalEmails[0],
 
   offices: [
     {
       title: "Registered Office",
 
       address:
-        "376, Dhyana Spoorthi Awas, Bokara Road, Godhani Satrapur, Kamthi, Mahadula, Nagpur - 441111, Maharashtra, India.",
+        "# 376, DHYANA SPOORTHI AWAS, Nagpur-441123, Nagpur (Dist), Maharashtra, India",
 
       icon: MapPin,
 
       mapUrl:
-        "https://www.google.com/maps/search/?api=1&query=376%2C%20Dhyana%20Spoorthi%20Awas%2C%20Bokara%20Road%2C%20Godhani%20Satrapur%2C%20Kamthi%2C%20Mahadula%2C%20Nagpur%20-%20441111%2C%20Maharashtra%2C%20India.",
+        "https://www.google.com/maps/search/?api=1&query=%23%20376%2C%20DHYANA%20SPOORTHI%20AWAS%2C%20Nagpur-441123%2C%20Nagpur%20(Dist)%2C%20Maharashtra%2C%20India",
 
       mapLabel: "View Nagpur Office",
 
@@ -53,12 +43,12 @@ const company = {
       title: "Administration Office",
 
       address:
-        "Flat No. G3, Banjara Springs, Road No. 10, Banjara Hills, Hyderabad - 500034, Telangana, India.",
+        "G3, Banjara Springs, Road No. 10, Banjara Hills, Hyderabad – 500034",
 
       icon: Building2,
 
       mapUrl:
-        "https://www.google.com/maps/search/?api=1&query=Flat%20No.%20G3%2C%20Banjara%20Springs%2C%20Road%20No.%2010%2C%20Banjara%20Hills%2C%20Hyderabad%20-%20500034%2C%20Telangana%2C%20India.",
+        "https://www.google.com/maps/search/?api=1&query=G3%2C%20Banjara%20Springs%2C%20Road%20No.%2010%2C%20Banjara%20Hills%2C%20Hyderabad%20%E2%80%93%20500034",
 
       mapLabel: "View Hyderabad Office",
 
@@ -125,25 +115,25 @@ export default function Footer() {
               aria-label="Sphoorthi Bioenergy Homepage"
               className="inline-flex max-w-full items-center"
             >
-              <div className="flex max-w-full shrink-0 items-center gap-1.5">
+              <div className="flex w-max shrink-0 items-center gap-2">
 
   <img
-    src="/images/sbpl-brand-logo.png"
+    src="/images/spoorthi_Logo.png"
     alt="SBPL"
-    className="h-[52px] w-[65px] shrink-0 object-contain mix-blend-multiply sm:h-[62px] sm:w-[78px]"
+    className="h-[46px] w-[46px] shrink-0 object-contain sm:h-[60px] sm:w-[60px]"
   />
 
-  <div className="flex min-w-0 flex-col justify-center">
+  <div className="flex w-max shrink-0 flex-col justify-center">
 
     <span
-      className="whitespace-nowrap bg-gradient-to-b from-[#399b20] to-[#073c1d] bg-clip-text text-[21px] font-black leading-none tracking-[-0.8px] text-transparent sm:text-[26px]"
+      className="whitespace-nowrap bg-gradient-to-b from-[#399b20] to-[#073c1d] bg-clip-text text-[18px] font-black leading-none tracking-[-0.8px] text-transparent sm:text-[23px] 2xl:text-[26px]"
       style={{ fontFamily: "Arial, sans-serif" }}
     >
       SPHOORTHI
     </span>
 
     <span
-      className="mt-1 whitespace-nowrap text-center text-[10px] font-semibold leading-none tracking-[3.5px] text-[#164b35] sm:text-[12px] sm:tracking-[4.5px]"
+      className="mt-1 whitespace-nowrap text-center text-[9px] font-semibold leading-none tracking-[2.8px] text-[#164b35] sm:text-[11px] sm:tracking-[3.5px] 2xl:text-[12px] 2xl:tracking-[4.5px]"
       style={{ fontFamily: "Arial, sans-serif" }}
     >
       BIO ENERGY
@@ -157,10 +147,7 @@ export default function Footer() {
             {/* COMPANY DESCRIPTION */}
 
             <p className="mt-5 max-w-[340px] text-[14px] leading-[1.9] text-[#667869]">
-              Advancing rural self-reliance through
-              renewable bioenergy, soil-regenerating
-              bio-fertilizers, and sustainable
-              agricultural practices.
+              Transforming Biomass into Clean Energy - Creating Value Across the Circular Bioeconomy
             </p>
 
             {/* 3F FRAMEWORK */}
@@ -244,7 +231,7 @@ export default function Footer() {
 
             <div className="mt-6 space-y-6">
 
-              {/* EMAIL */}
+              {/* GENERAL INFORMATION */}
 
               <div className="flex items-start gap-3">
 
@@ -252,56 +239,95 @@ export default function Footer() {
                   <Mail size={19} />
                 </div>
 
-                <div className="min-w-0">
+                <div className="min-w-0 flex-1">
 
-                  <p className="mb-1 text-xs font-semibold uppercase tracking-[0.1em] text-[#859d85]">
-                    Email
+                  <p className="mb-2 text-xs font-semibold uppercase tracking-[0.1em] text-[#859d85]">
+                    For Information
                   </p>
 
+                  <div className="flex flex-col gap-2">
+
+                    {officialContacts.generalEmails.map((email) => (
+
+                      <a
+                        key={email}
+                        href={`mailto:${email}`}
+                        className="block break-all text-[13px] font-medium leading-6 text-[#315e3d] hover:text-[#4b954f] hover:underline"
+                      >
+                        {email}
+                      </a>
+
+                    ))}
+
+                  </div>
+
                   <a
-                    href={`mailto:${company.email}`}
-                    className="break-all text-[14px] font-medium leading-7 text-[#315e3d] transition-colors hover:text-[#4b954f] hover:underline"
+                    href={officialContacts.website}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-2 block break-all text-[13px] font-medium text-[#315e3d] hover:underline"
                   >
-                    {company.email}
+                    www.sphoorthibioenergy.com
                   </a>
 
                 </div>
 
               </div>
 
-              {/* PHONE NUMBERS */}
+              {/* PROJECT CONTACTS */}
 
-              <div className="flex items-start gap-3">
+              <div className="border-t border-[#dbe8d5] pt-5">
 
-                <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-[#dcebd8] bg-white text-[#4d8d4d]">
-                  <Phone size={19} />
-                </div>
+                <h4 className="mb-4 font-serif text-[17px] font-semibold text-[#194c33]">
+                  Contact Persons for Projects
+                </h4>
 
-                <div className="min-w-0">
+                <div className="space-y-4">
 
-                  <p className="mb-2 text-xs font-semibold uppercase tracking-[0.1em] text-[#859d85]">
-                    Phone
-                  </p>
+                  {officialContacts.projectContacts.map((person) => (
 
-                  <div className="flex flex-col gap-2">
+                    <div
+                      key={person.name}
+                      className="min-w-0 rounded-xl border border-[#e0ebdb] bg-white/75 p-3 transition-all duration-300 hover:border-[#bedabd] hover:bg-white"
+                    >
 
-                    {company.phones.map((phone) => (
+                      <p className="text-[14px] font-semibold leading-6 text-[#245b3b]">
+                        {person.name}
+                      </p>
+
                       <a
-                        key={phone.link}
-                        href={phone.link}
-                        className="w-fit text-[14px] font-medium text-[#315e3d] transition-colors hover:text-[#4b954f] hover:underline"
+                        href={person.phoneHref}
+                        className="mt-2 flex items-center gap-2 text-[13px] font-medium text-[#315e3d] hover:underline"
                       >
-                        {phone.display}
+                        <Phone size={14} className="shrink-0 text-[#4d8d4d]" />
+                        {person.phone}
                       </a>
-                    ))}
 
-                  </div>
+                      <div className="mt-2 space-y-1">
+
+                        {person.emails.map((email) => (
+
+                          <a
+                            key={email}
+                            href={`mailto:${email}`}
+                            className="block break-all text-[12px] font-medium leading-6 text-[#315e3d] hover:text-[#4b954f] hover:underline"
+                          >
+                            {email}
+                          </a>
+
+                        ))}
+
+                      </div>
+
+                    </div>
+
+                  ))}
 
                 </div>
 
               </div>
 
-              {/* ENQUIRY BUTTON */}
+{/* ENQUIRY BUTTON */}
 
               <a
                 href={`mailto:${company.email}?subject=${encodeURIComponent(

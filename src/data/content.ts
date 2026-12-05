@@ -23,7 +23,7 @@ export const company = {
   name: "Sphoorthi Bioenergy",
   fullName: "Sphoorthi Bioenergy Private Limited",
   tagline:
-    "Bio-Sustainable Solutions for a Greener Tomorrow.",
+    "Transforming Biomass into Clean Energy - Creating Value Across the Circular Bioeconomy",
   email: "",
   phone: "",
   address: "",

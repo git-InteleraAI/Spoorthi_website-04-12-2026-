@@ -129,27 +129,27 @@ export default function Header() {
                 duration: 0.3,
                 ease: "easeOut",
               }}
-              className="relative flex h-[68px] w-[220px] max-w-full shrink-0 items-center justify-start sm:h-[76px] sm:w-[290px] xl:w-[260px] 2xl:h-[82px] 2xl:w-[320px]"
+              className="relative flex h-[68px] w-fit shrink-0 items-center justify-start sm:h-[76px] 2xl:h-[82px]"
             >
-              <div className="flex max-w-full shrink-0 items-center gap-1.5">
+              <div className="flex w-max shrink-0 items-center gap-2">
 
   <img
-    src="/images/sbpl-brand-logo.png"
+    src="/images/spoorthi_Logo.png"
     alt="SBPL"
-    className="h-[52px] w-[65px] shrink-0 object-contain mix-blend-multiply sm:h-[62px] sm:w-[78px]"
+    className="h-[46px] w-[46px] shrink-0 object-contain sm:h-[60px] sm:w-[60px]"
   />
 
-  <div className="flex min-w-0 flex-col justify-center">
+  <div className="flex w-max shrink-0 flex-col justify-center">
 
     <span
-      className="whitespace-nowrap bg-gradient-to-b from-[#399b20] to-[#073c1d] bg-clip-text text-[21px] font-black leading-none tracking-[-0.8px] text-transparent sm:text-[26px]"
+      className="whitespace-nowrap bg-gradient-to-b from-[#399b20] to-[#073c1d] bg-clip-text text-[18px] font-black leading-none tracking-[-0.8px] text-transparent sm:text-[23px] 2xl:text-[26px]"
       style={{ fontFamily: "Arial, sans-serif" }}
     >
       SPHOORTHI
     </span>
 
     <span
-      className="mt-1 whitespace-nowrap text-center text-[10px] font-semibold leading-none tracking-[3.5px] text-[#164b35] sm:text-[12px] sm:tracking-[4.5px]"
+      className="mt-1 whitespace-nowrap text-center text-[9px] font-semibold leading-none tracking-[2.8px] text-[#164b35] sm:text-[11px] sm:tracking-[3.5px] 2xl:text-[12px] 2xl:tracking-[4.5px]"
       style={{ fontFamily: "Arial, sans-serif" }}
     >
       BIO ENERGY

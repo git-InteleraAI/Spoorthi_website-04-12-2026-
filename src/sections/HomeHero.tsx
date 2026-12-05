@@ -250,9 +250,12 @@ export default function HomeHero() {
             className="sbpl-hero-title font-serif text-[clamp(2.6rem,4.65vw,5.55rem)] font-semibold leading-[1.06] tracking-[-0.048em] text-[#143e2b]"
           >
             <span className="block">Transforming</span>
-            <span className="mt-1 block text-[#4b8d4d]">Bio-Matter into</span>
-            <span className="mt-1 block">Clean Energy<span className="text-[#69ad69]">.</span></span>
-          </motion.h1>
+            <span className="mt-1 block text-[#4b8d4d]">Biomass into</span>
+            <span className="mt-1 block">Clean Energy</span>
+            <span className="mt-3 block font-serif text-lg font-semibold leading-snug tracking-normal text-[#4b8d4d] sm:text-xl xl:text-2xl">
+              - Creating Value Across the Circular Bioeconomy
+            </span>
+</motion.h1>
 
           <motion.p
             initial={reduceMotion ? false : { opacity: 0, y: 18 }}
